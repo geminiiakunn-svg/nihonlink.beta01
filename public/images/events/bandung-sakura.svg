@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 520" fill="none">
+  <rect width="420" height="520" fill="#F4B6C2"/>
+  <circle cx="210" cy="220" r="120" fill="#F6EFE3" fill-opacity="0.72"/>
+  <path d="M210 130c22 24 22 58 0 82-22-24-22-58 0-82ZM210 228c22 24 22 58 0 82-22-24-22-58 0-82ZM120 220c24-22 58-22 82 0-24 22-58 22-82 0ZM218 220c24-22 58-22 82 0-24 22-58 22-82 0Z" fill="#C8362B"/>
+  <circle cx="210" cy="220" r="14" fill="#8E1F1A"/>
+  <text x="210" y="458" text-anchor="middle" fill="#2A1A18" font-family="serif" font-size="28" font-weight="700">SAKURA</text>
+</svg>

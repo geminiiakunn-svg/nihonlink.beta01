@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none">
+  <rect width="400" height="260" fill="#EFECE4"/>
+  <!-- Mangkuk ramen & sumpit (Kuliner) -->
+  <path d="M116 134h168c0 42-34 68-84 68s-84-26-84-68Z" fill="#FFFFFF" stroke="#25406B" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M168 202h64" stroke="#25406B" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M140 116c0-10 8-16 8-26M172 116c0-10 8-16 8-26M204 116c0-10 8-16 8-26" stroke="#C8362B" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M226 112l62-44M236 122l58-34" stroke="#25406B" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" fill="none">
+  <rect width="640" height="460" rx="12" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="639" height="459" rx="11.5" stroke="#DDD8CC"/>
+
+  <!-- Grid peta halus -->
+  <g stroke="#DDD8CC" stroke-width="1">
+    <path d="M80 0v460M160 0v460M240 0v460M320 0v460M400 0v460M480 0v460M560 0v460"/>
+    <path d="M0 92h640M0 184h640M0 276h640M0 368h640"/>
+  </g>
+
+  <!-- Siluet kepulauan bergaya kartografi datar -->
+  <g fill="#EFECE4" stroke="#C8C1B2" stroke-width="1.5" stroke-linejoin="round">
+    <!-- Sumatera -->
+    <path d="M58 122l44 18 36 46 34 52-18 22-46-32-44-62-22-34 16-10Z"/>
+    <!-- Jawa -->
+    <path d="M168 292l58-8 72 6 58 14-8 24-66 4-78-6-42-14 6-20Z"/>
+    <!-- Kalimantan -->
+    <path d="M236 126l56-16 54 18 20 46-24 44-56 6-46-22-18-42 14-34Z"/>
+    <!-- Sulawesi -->
+    <path d="M398 148l42-18 34 16-18 26 24 22-18 28-28-14-14 34-26-8 10-42-16-24 10-20Z"/>
+    <!-- Bali & Nusa Tenggara -->
+    <path d="M372 314l26-4 32 4 38 6-6 14-44 2-44-6-2-16Z"/>
+    <!-- Papua -->
+    <path d="M504 202l48-14 58 26 12 46-34 18-52-16-36-24 4-36Z"/>
+  </g>
+
+  <!-- Jalur koneksi antar kota -->
+  <path d="M116 178C164 210 198 258 222 296" stroke="#25406B" stroke-width="2" stroke-dasharray="6 6" stroke-linecap="round"/>
+  <path d="M222 296C262 284 300 286 338 308" stroke="#25406B" stroke-width="2" stroke-linecap="round"/>
+  <path d="M338 308C366 260 398 216 426 196" stroke="#25406B" stroke-width="2" stroke-dasharray="6 6" stroke-linecap="round"/>
+  <path d="M222 296C252 240 278 202 296 176" stroke="#DDD8CC" stroke-width="2" stroke-dasharray="4 6" stroke-linecap="round"/>
+
+  <!-- Pin lokasi utama (Indigo & Merah untuk titik aktif) -->
+  <!-- Jakarta / Jawa Barat -->
+  <g transform="translate(206 296)">
+    <circle r="14" fill="#F6F4EF" stroke="#C8362B" stroke-width="2.5"/>
+    <circle r="5" fill="#C8362B"/>
+  </g>
+  <!-- Surabaya / Malang -->
+  <g transform="translate(318 306)">
+    <circle r="10" fill="#FFFFFF" stroke="#25406B" stroke-width="2.5"/>
+    <circle r="3.5" fill="#25406B"/>
+  </g>
+  <!-- Yogyakarta / Solo -->
+  <g transform="translate(268 308)">
+    <circle r="9" fill="#FFFFFF" stroke="#25406B" stroke-width="2"/>
+    <circle r="3" fill="#25406B"/>
+  </g>
+  <!-- Medan -->
+  <g transform="translate(106 168)">
+    <circle r="9" fill="#FFFFFF" stroke="#25406B" stroke-width="2"/>
+    <circle r="3" fill="#25406B"/>
+  </g>
+  <!-- Makassar -->
+  <g transform="translate(422 204)">
+    <circle r="9" fill="#FFFFFF" stroke="#25406B" stroke-width="2"/>
+    <circle r="3" fill="#25406B"/>
+  </g>
+  <!-- Bali -->
+  <g transform="translate(382 320)">
+    <circle r="9" fill="#FFFFFF" stroke="#25406B" stroke-width="2"/>
+    <circle r="3" fill="#25406B"/>
+  </g>
+
+  <!-- Label kartu kecil bergaya peta -->
+  <g transform="translate(44 36)">
+    <rect width="166" height="44" rx="6" fill="#F6F4EF" stroke="#DDD8CC"/>
+    <circle cx="20" cy="22" r="5" fill="#C8362B"/>
+    <text x="34" y="20" fill="#1B1F2A" font-family="sans-serif" font-size="12" font-weight="700">Peta Komunitas</text>
+    <text x="34" y="34" fill="#6B7280" font-family="sans-serif" font-size="10">Lokasi terverifikasi</text>
+  </g>
+
+  <!-- Kompas sederhana kanan atas -->
+  <g transform="translate(566 66)" stroke="#25406B" stroke-width="1.5">
+    <circle r="22" fill="#F6F4EF" stroke="#DDD8CC"/>
+    <path d="M0-14v28M-14 0h28"/>
+    <path d="M0-14l4 10h-8l4-10Z" fill="#C8362B" stroke="none"/>
+    <text x="0" y="-27" text-anchor="middle" fill="#6B7280" stroke="none" font-family="sans-serif" font-size="10" font-weight="700">U</text>
+  </g>
+</svg>

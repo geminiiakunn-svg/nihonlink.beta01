@@ -1,0 +1,469 @@
+/* Admin Places Stylesheet – Tema Terang Krem & Merah NihonLink */
+.page-header:has(.admin-place-heading) {
+    padding-top: var(--navbar-height, 68px);
+    border-bottom: 1px solid #E3D7C3;
+    background: #FFFFFF;
+}
+
+.page-header__inner:has(.admin-place-heading) {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 24px 20px;
+}
+
+.page-header__inner:has(.admin-place-heading) h2 {
+    margin: 0;
+    color: #2A1A18 !important;
+    font-family: 'Shippori Mincho', Georgia, serif;
+    font-size: 1.65rem;
+    font-weight: 700;
+}
+
+.admin-place-heading p {
+    margin-top: 6px;
+    color: #5C4946;
+    font-size: 0.94rem;
+}
+
+#admin-place-management.admin-place-page {
+    width: min(100% - 32px, 1280px);
+    margin: 0 auto;
+    padding: 36px 0 64px;
+}
+
+#admin-place-form-page.admin-place-page--form {
+    width: min(100% - 32px, 900px);
+    margin: 0 auto;
+    padding: 36px 0 64px;
+}
+
+.admin-place-toolbar {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.admin-place-toolbar h3 {
+    color: #2A1A18;
+    font-family: 'Shippori Mincho', Georgia, serif;
+    font-size: 1.45rem;
+    line-height: 1.3;
+}
+
+.admin-place-toolbar p {
+    margin-top: 4px;
+    color: #5C4946;
+    font-size: 0.9rem;
+}
+
+.admin-place-primary,
+.admin-place-search button,
+.admin-place-form-actions button {
+    display: inline-flex;
+    min-height: 42px;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px;
+    border: 0;
+    border-radius: 9999px;
+    background: #C8362B;
+    color: #FFFFFF;
+    font: inherit;
+    font-size: 0.88rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.admin-place-primary:hover,
+.admin-place-search button:hover,
+.admin-place-form-actions button:hover {
+    background: #8E1F1A;
+}
+
+.admin-place-panel,
+.admin-place-form-card {
+    overflow: hidden;
+    border: 1px solid #E3D7C3;
+    border-radius: 16px;
+    background: #FFFFFF;
+}
+
+.admin-place-tools {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px;
+    border-bottom: 1px solid #E3D7C3;
+}
+
+.admin-place-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.admin-place-filters a {
+    padding: 6px 13px;
+    border: 1px solid #E3D7C3;
+    border-radius: 9999px;
+    background: #FFFFFF;
+    color: #5C4946;
+    font-size: 0.84rem;
+    font-weight: 600;
+}
+
+.admin-place-filters a:hover {
+    border-color: #C8362B;
+    color: #8E1F1A;
+}
+
+.admin-place-filters a.active {
+    border-color: #C8362B;
+    background: #C8362B;
+    color: #FFFFFF;
+}
+
+.admin-place-search {
+    display: flex;
+    width: min(100%, 480px);
+    gap: 10px;
+}
+
+.admin-place-search input {
+    width: 100%;
+    min-height: 42px;
+    padding: 0 14px;
+    border: 1px solid #E3D7C3;
+    border-radius: 9999px;
+    background: #F6EFE3;
+    color: #2A1A18;
+    font: inherit;
+    font-size: 0.9rem;
+}
+
+.admin-place-search input:focus {
+    background: #FFFFFF;
+    border-color: #C8362B;
+}
+
+.admin-place-table-wrap { overflow-x: auto; }
+.admin-place-table { width: 100%; border-collapse: collapse; text-align: left; background: #FFFFFF; }
+
+.admin-place-table th {
+    padding: 13px 16px;
+    border-bottom: 1px solid #E3D7C3;
+    background: #F6EFE3;
+    color: #2A1A18;
+    font-size: 0.82rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.admin-place-table td {
+    padding: 15px 16px;
+    border-bottom: 1px solid #E3D7C3;
+    color: #2A1A18;
+    vertical-align: middle;
+}
+
+.admin-place-table tbody tr:last-child td { border-bottom: 0; }
+
+.admin-place-name {
+    display: flex;
+    min-width: 260px;
+    align-items: center;
+    gap: 12px;
+}
+
+.admin-place-name img,
+.admin-place-no-photo {
+    width: 60px;
+    height: 54px;
+    flex: 0 0 60px;
+    border-radius: 8px;
+    object-fit: cover;
+    border: 1px solid #E3D7C3;
+}
+
+.admin-place-no-photo {
+    display: grid;
+    place-items: center;
+    padding: 4px;
+    background: #EFE5D4;
+    color: #5C4946;
+    font-size: 0.7rem;
+    text-align: center;
+}
+
+.admin-place-name strong { display: block; color: #2A1A18; font-size: 0.92rem; }
+.admin-place-name p { max-width: 45ch; margin-top: 4px; color: #5C4946; font-size: 0.82rem; line-height: 1.45; }
+
+.admin-place-category {
+    display: inline-flex;
+    padding: 4px 10px;
+    border-radius: 9999px;
+    background: #FDECEB;
+    color: #8E1F1A;
+    font-size: 0.78rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.admin-place-coordinate { color: #5C4946; font-size: 0.82rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.admin-place-status {
+    display: inline-flex;
+    padding: 4px 10px;
+    border-radius: 9999px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.admin-place-status--approved { background: #ECFDF3; color: #067647; }
+.admin-place-status--rejected { background: #FDECEB; color: #8E1F1A; }
+
+.admin-place-row-actions { display: flex; align-items: center; gap: 8px; }
+
+.admin-place-row-actions a,
+.admin-place-row-actions button {
+    padding: 6px 12px;
+    border: 1px solid #E3D7C3;
+    border-radius: 9999px;
+    background: #FFFFFF;
+    color: #2A1A18;
+    font: inherit;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.admin-place-row-actions a:hover,
+.admin-place-row-actions button:hover {
+    border-color: #C8362B;
+    color: #8E1F1A;
+    background: #FDECEB;
+}
+
+.admin-place-pagination { padding: 16px 20px; border-top: 1px solid #E3D7C3; }
+.admin-place-empty { padding: 56px 24px; text-align: center; }
+.admin-place-empty h3 { color: #2A1A18; font-family: 'Shippori Mincho', Georgia, serif; font-size: 1.2rem; }
+.admin-place-empty p { margin-top: 6px; color: #5C4946; font-size: 0.9rem; }
+
+.admin-place-alert {
+    margin-bottom: 18px;
+    padding: 12px 16px;
+    border: 1px solid #ABEFC6;
+    border-radius: 8px;
+    background: #ECFDF3;
+    color: #067647;
+}
+
+.admin-place-form-card { padding: clamp(20px, 4vw, 36px); }
+
+.admin-place-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 22px;
+    padding: 7px 14px;
+    border: 1px solid #E3D7C3;
+    border-radius: 9999px;
+    background: #F6EFE3;
+    color: #2A1A18;
+    font-size: 0.88rem;
+    font-weight: 700;
+}
+
+.admin-place-back:hover { border-color: #C8362B; color: #8E1F1A; }
+
+.admin-place-form { display: grid; gap: 20px; }
+
+.admin-place-form-field label {
+    display: block;
+    margin-bottom: 6px;
+    color: #2A1A18;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.admin-place-form-field label span { color: #5C4946; font-size: 0.8rem; font-weight: 400; }
+
+.admin-place-form-field input:not([type='file']),
+.admin-place-form-field textarea {
+    display: block;
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid #E3D7C3;
+    border-radius: 8px;
+    background: #FFFFFF;
+    color: #2A1A18;
+    font: inherit;
+    font-size: 0.92rem;
+}
+
+.admin-place-form-field textarea { min-height: 120px; resize: vertical; }
+
+.admin-place-form-field input[type='file'] {
+    width: 100%;
+    padding: 10px;
+    border: 1px dashed #E3D7C3;
+    border-radius: 8px;
+    background: #F6EFE3;
+    color: #5C4946;
+}
+
+.admin-place-current-image {
+    display: block;
+    width: 180px;
+    height: 120px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    object-fit: cover;
+    border: 1px solid #E3D7C3;
+}
+
+.admin-place-form-coordinates {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.admin-place-error { margin-top: 5px; color: #8E1F1A; font-size: 0.82rem; }
+
+.admin-place-form-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    padding-top: 18px;
+    border-top: 1px solid #E3D7C3;
+}
+
+.admin-place-form-actions > a {
+    padding: 10px 18px;
+    border: 1px solid #E3D7C3;
+    border-radius: 9999px;
+    background: #F6EFE3;
+    color: #2A1A18;
+    font-size: 0.88rem;
+    font-weight: 700;
+}
+
+@media (max-width: 700px) {
+    .admin-place-toolbar { align-items: flex-start; flex-direction: column; }
+    .admin-place-search { width: 100%; }
+    .admin-place-form-coordinates { grid-template-columns: 1fr; }
+}
+
+/* ============================================================
+   Tema gelap – override warna hardcode di halaman kelola tempat
+   ============================================================ */
+html.dark .page-header:has(.admin-place-heading),
+html.dark .admin-place-panel,
+html.dark .admin-place-form-card,
+html.dark .admin-place-table,
+html.dark .admin-place-search input:focus {
+    border-color: var(--border);
+    background: var(--surface);
+}
+
+html.dark .page-header__inner:has(.admin-place-heading) h2,
+html.dark .admin-place-toolbar h3,
+html.dark .admin-place-table th,
+html.dark .admin-place-table td,
+html.dark .admin-place-name strong,
+html.dark .admin-place-empty h3,
+html.dark .admin-place-form-field label,
+html.dark .admin-place-form-field input:not([type='file']),
+html.dark .admin-place-form-field textarea,
+html.dark .admin-place-row-actions a,
+html.dark .admin-place-row-actions button,
+html.dark .admin-place-back,
+html.dark .admin-place-form-actions > a {
+    color: var(--text);
+}
+
+html.dark .admin-place-heading p,
+html.dark .admin-place-toolbar p,
+html.dark .admin-place-filters a,
+html.dark .admin-place-coordinate,
+html.dark .admin-place-name p,
+html.dark .admin-place-form-field label span,
+html.dark .admin-place-form-field input[type='file'],
+html.dark .admin-place-empty p {
+    color: var(--text-muted);
+}
+
+html.dark .admin-place-tools,
+html.dark .admin-place-filters a,
+html.dark .admin-place-search input,
+html.dark .admin-place-table th,
+html.dark .admin-place-table td,
+html.dark .admin-place-name img,
+html.dark .admin-place-no-photo,
+html.dark .admin-place-row-actions a,
+html.dark .admin-place-row-actions button,
+html.dark .admin-place-pagination,
+html.dark .admin-place-back,
+html.dark .admin-place-form-field input:not([type='file']),
+html.dark .admin-place-form-field textarea,
+html.dark .admin-place-form-field input[type='file'],
+html.dark .admin-place-current-image,
+html.dark .admin-place-form-actions,
+html.dark .admin-place-form-actions > a {
+    border-color: var(--border);
+}
+
+html.dark .admin-place-search input,
+html.dark .admin-place-back,
+html.dark .admin-place-form-field input[type='file'],
+html.dark .admin-place-form-actions > a,
+html.dark .admin-place-no-photo {
+    background: var(--color-surface-muted);
+}
+
+html.dark .admin-place-table th {
+    background: var(--color-surface-muted);
+}
+
+html.dark .admin-place-row-actions a:hover,
+html.dark .admin-place-row-actions button:hover {
+    background: var(--color-red-soft);
+    border-color: var(--accent);
+    color: var(--accent-strong);
+}
+
+html.dark .admin-place-filters a:hover,
+html.dark .admin-place-back:hover {
+    border-color: var(--accent);
+    color: var(--accent-strong);
+}
+
+html.dark .admin-place-filters a.active,
+html.dark .admin-place-primary,
+html.dark .admin-place-search button,
+html.dark .admin-place-form-actions button {
+    background: #C8362B;
+    color: #FFFFFF;
+}
+
+html.dark .admin-place-category,
+html.dark .admin-place-status--rejected {
+    background: rgba(226, 72, 60, 0.16);
+    color: #FF8A7E;
+}
+
+html.dark .admin-place-status--approved,
+html.dark .admin-place-alert {
+    background: rgba(94, 224, 160, 0.12);
+    border-color: rgba(94, 224, 160, 0.35);
+    color: #8FF0BC;
+}
+
+html.dark .admin-place-error {
+    color: #FF8A7E;
+}

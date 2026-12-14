@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 520" fill="none">
+  <rect width="420" height="520" fill="#F6EFE3"/>
+  <rect x="24" y="24" width="372" height="472" rx="20" stroke="#C8362B" stroke-width="4"/>
+  <circle cx="210" cy="215" r="78" fill="#C8362B"/>
+  <circle cx="150" cy="175" r="36" fill="#F4B6C2"/>
+  <circle cx="270" cy="255" r="28" fill="#8E1F1A"/>
+  <text x="210" y="446" text-anchor="middle" fill="#2A1A18" font-family="serif" font-size="26" font-weight="700">GATHERING</text>
+</svg>

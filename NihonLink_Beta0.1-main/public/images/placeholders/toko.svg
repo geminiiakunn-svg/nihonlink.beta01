@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none">
+  <rect width="400" height="260" fill="#EFECE4"/>
+  <!-- Fasad toko / etalase (Toko) -->
+  <rect x="118" y="106" width="164" height="92" rx="4" fill="#FFFFFF" stroke="#25406B" stroke-width="2.5"/>
+  <path d="M108 106l14-42h156l14 42H108Z" fill="#25406B"/>
+  <path d="M148 64v42M182 64v42M218 64v42M252 64v42" stroke="#F6F4EF" stroke-width="2"/>
+  <rect x="142" y="132" width="60" height="42" rx="4" fill="#F6F4EF" stroke="#DDD8CC" stroke-width="2"/>
+  <rect x="220" y="132" width="38" height="66" rx="3" fill="#C8362B"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 520" fill="none">
+  <defs>
+    <linearGradient id="ev5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8E1F1A"/>
+      <stop offset="1" stop-color="#2A1A18"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="520" fill="url(#ev5)"/>
+  <path d="M90 360L210 120l120 240H90Z" stroke="#F6EFE3" stroke-width="8" stroke-linejoin="round"/>
+  <circle cx="210" cy="260" r="36" fill="#C8362B" stroke="#F4B6C2" stroke-width="6"/>
+  <text x="210" y="458" text-anchor="middle" fill="#F6EFE3" font-family="serif" font-size="26" font-weight="700">COMPETITION</text>
+</svg>
