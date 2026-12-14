@@ -27,3 +27,6 @@ Homestead.yaml
 Thumbs.db
 
 .omo/
+
+package.json
+package-lock.json
